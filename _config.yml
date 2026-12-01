@@ -254,8 +254,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Einstein]
-  first_name: [Albert, A.]
+  last_name: [Sáez-Maldonado]
+  first_name: [Francisco Javier, Francisco J., F. Javier, F. J.]
 
   style: apa
   locale: en
