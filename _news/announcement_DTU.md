@@ -6,7 +6,6 @@ inline: false
 related_posts: true
 ---
 
-I was invited by [Ignacio Peis]() and [Jes Frellsen]() for a three month research visit. I will be working with them on closed form Distributional Diffusion models. 
+I was invited by [Ignacio Peis]() and [Jes Frellsen]() for a three month research visit. I will be working with them on closed form Distributional Diffusion models.
 
 ---
-

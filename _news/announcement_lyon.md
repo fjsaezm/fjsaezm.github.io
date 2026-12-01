@@ -12,4 +12,3 @@ Challenges at _Faculté de Médecine et de Maïeutique Lyon Sud_.
 Find the slides to the seminar [here!](/access/LyonSeminar.pdf)
 
 ---
-
